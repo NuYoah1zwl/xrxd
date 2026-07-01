@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>活动详情 | 夏日灵感·潮玩市集</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="phone subpage">
+    <header class="topbar">
+      <a href="showcase.html" aria-label="返回展示页">←</a>
+      <span>活动详情</span>
+      <a href="booking.html">预约</a>
+    </header>
+
+    <section class="section detail-hero">
+      <img src="images/标题文字.png" alt="夏日灵感潮玩市集">
+      <p>3 天限定路线已经排好，白天逛灵感，夜晚进入夏日派对。</p>
+    </section>
+
+    <section class="section schedule" data-tabs>
+      <div class="section-head">
+        <p class="eyebrow">3-DAY PLAN</p>
+        <h1>每日高光排期</h1>
+      </div>
+      <div class="tab-buttons" role="tablist">
+        <button class="active" type="button" data-tab="day1">Day 1</button>
+        <button type="button" data-tab="day2">Day 2</button>
+        <button type="button" data-tab="day3">Day 3</button>
+      </div>
+
+      <div class="tab-panel active" data-panel="day1">
+        <button class="timeline-item" data-modal-title="开市巡游" data-modal-text="潮流主理人、饮品站和露营区一起完成开市巡游，前 100 名入场用户可领取限定冰感贴纸。">
+          <span>10:00</span>
+          <strong>开市巡游</strong>
+          <em>点亮夏日入口</em>
+        </button>
+        <button class="timeline-item" data-modal-title="露营 Chill Talk" data-modal-text="户外玩家分享轻量露营装备、城市周边路线和夏日拍摄技巧。">
+          <span>15:30</span>
+          <strong>露营 Chill Talk</strong>
+          <em>自然露营区</em>
+        </button>
+        <button class="timeline-item" data-modal-title="日落 DJ Set" data-modal-text="日落时段切换成橙色灯光，饮品站推出落日限定杯。">
+          <span>18:40</span>
+          <strong>日落 DJ Set</strong>
+          <em>饮品站旁舞台</em>
+        </button>
+      </div>
+
+      <div class="tab-panel" data-panel="day2">
+        <button class="timeline-item" data-modal-title="潮牌主理人上新" data-modal-text="3 个独立品牌主理人带来夏日联名款，现场开放试穿和拍摄。">
+          <span>13:00</span>
+          <strong>潮牌主理人上新</strong>
+          <em>快闪店 A 区</em>
+        </button>
+        <button class="timeline-item" data-modal-title="冰饮隐藏菜单" data-modal-text="说出口令“夏天别停”，即可抽取隐藏饮品口味和限定杯套。">
+          <span>16:20</span>
+          <strong>冰饮隐藏菜单</strong>
+          <em>网红饮品站</em>
+        </button>
+        <button class="timeline-item" data-modal-title="夜光贴纸交换" data-modal-text="带任意潮玩小物入场，可在交换角参与贴纸、徽章和挂件交换。">
+          <span>20:00</span>
+          <strong>夜光贴纸交换</strong>
+          <em>潮玩交换角</em>
+        </button>
+      </div>
+
+      <div class="tab-panel" data-panel="day3">
+        <button class="timeline-item" data-modal-title="夏日快照评选" data-modal-text="现场投票选出最具夏日灵感穿搭，获得品牌联名礼包。">
+          <span>14:00</span>
+          <strong>夏日快照评选</strong>
+          <em>中央舞台</em>
+        </button>
+        <button class="timeline-item" data-modal-title="限定收官补货" data-modal-text="最后一轮限定商品和饮品补货，数量有限，售完即止。">
+          <span>17:30</span>
+          <strong>限定收官补货</strong>
+          <em>全场摊位</em>
+        </button>
+        <button class="timeline-item" data-modal-title="夏夜收官派对" data-modal-text="灯串、泡泡机和夏夜歌单一起收尾，完成 3 天市集打卡。">
+          <span>19:30</span>
+          <strong>夏夜收官派对</strong>
+          <em>露营草坪</em>
+        </button>
+      </div>
+    </section>
+
+    <section class="section map-card">
+      <div class="section-head">
+        <p class="eyebrow">MARKET MAP</p>
+        <h2>市集导览</h2>
+      </div>
+      <div class="map-board">
+        <button class="map-pin camp-pin" data-modal-title="自然露营区" data-modal-text="草坪帐篷、露营车、灯串座位和光影拍照点集中在这里。">露营</button>
+        <button class="map-pin drink-pin" data-modal-title="网红饮品站" data-modal-text="提供限定冰饮、隐藏菜单和杯套盲抽，排队区靠近入口。">饮品</button>
+        <button class="map-pin brand-pin" data-modal-title="潮牌快闪店" data-modal-text="服饰、配件、潮玩小物与主理人签售都在快闪店区域。">潮牌</button>
+        <img src="images/图层 6.png" alt="市集空间插画">
+      </div>
+      <button class="secondary-cta" type="button" data-open-map>一键查看导航路线</button>
+    </section>
+  </main>
+
+  <div class="modal" data-modal aria-hidden="true">
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" type="button" data-close-modal aria-label="关闭弹窗">×</button>
+      <p class="eyebrow">POP-UP INFO</p>
+      <h2 id="modalTitle">活动详情</h2>
+      <p data-modal-body>点击日程或地图点位查看详细说明。</p>
+    </div>
+  </div>
+
+  <nav class="bottom-nav" aria-label="页面导航">
+    <a href="index.html">首页</a>
+    <a href="showcase.html">展示</a>
+    <a class="active" href="detail.html">详情</a>
+    <a href="booking.html">预约</a>
+  </nav>
+
+  <script src="script.js"></script>
+</body>
+</html>
